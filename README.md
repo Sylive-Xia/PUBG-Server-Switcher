@@ -12,6 +12,10 @@
   <img src="docs/screenshots/dark.png" width="300" alt="深色主题">
 </p>
 
+## 下载
+
+不想自己编译的话，到 [Releases](../../releases) 页面下载编译好的 `PUBG-Switch.exe` 即可（Windows 10/11 x64）。
+
 ## 功能
 
 - **点一下就切服**：点击区服行 → 先清缓存，再切系统时区；切完实时显示「当前时区」
